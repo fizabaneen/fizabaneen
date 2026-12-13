@@ -53,6 +53,12 @@ What sets me apart: I hold a **BS in Finance & Economics** from the University o
 
 ---
 
+## 🎓 Education
+
+- **BS in Computer Science** — *Virtual University of Pakistan (In Progress)*
+
+---
+
 ## 🚀 Featured Projects
 
 ### [Sahulat — Everyday Home Services Platform](https://sahulat-home-services-ui.vercel.app/)
