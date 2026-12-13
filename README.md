@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Fizza Baneen</h1>              
+<h1 align="center">Hi 👋, I'm Fizza Baneen</h1>               
 <h3 align="center">MERN Stack Developer · AI Enthusiast · Fintech-Minded Engineer</h3>         
       
 <p align="center">    
@@ -22,7 +22,7 @@
 
 **MERN Stack Developer** with a sharp eye for clean architecture, performant UIs, and intelligent systems. I design and ship full-stack web applications — from RESTful APIs in Node.js to state-managed React frontends — with a relentless focus on code quality, scalability, and real-world impact.
 
-What sets me apart: I hold a **BS in Finance & Economics** from the University of Karachi, giving me a rare edge in building **fintech-grade** applications where domain logic and data-driven decision-making are built directly into the product.
+What sets me apart: I hold a **BSCS in Computer Scirnce** from the Virtual University, giving me a rare edge in building **fintech-grade** applications where domain logic and data-driven decision-making are built directly into the product.
 
 > 🧠 Actively integrating AI capabilities (OpenAI API) into production workflows · 🌍 Open to Full-Time & Freelance Opportunities
 
