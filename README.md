@@ -53,6 +53,38 @@ What sets me apart: I hold a **BS in Finance & Economics** from the University o
 
 ---
 
+## 🎓 Education
+
+- **BS in Computer Science** — *Virtual University of Pakistan (In Progress)*
+
+---
+
+## 🚀 Featured Projects
+
+### [Sahulat — Everyday Home Services Platform](https://sahulat-home-services-ui.vercel.app/)
+
+![Sahulat preview](./assets/sahulat.png)
+
+- Full-stack home services UI with service booking workflows
+- Responsive dashboard and modern component architecture
+
+### [FocusFlow — Intentional Focus Workspace](https://focus-flow-two-psi.vercel.app/)
+
+![FocusFlow preview](./assets/focusflow.png)
+
+- Productivity and deep-work workspace for distraction-free task execution
+- Session tracking for intentional focus and progress review
+
+### [Wavenest Studio — Precision Audio Metering & Reference Suite](https://vercel.app)
+
+![Wavenest Studio preview](./assets/wavenest.png)
+
+- Browser-based audio analysis suite with 20Hz–20kHz real-time FFT spectrum
+- BS.1770 LUFS loudness metering and stereo goniometer/phase correlation
+- BPM and key detection with YouTube/lossless audio reference workflows
+
+---
+
 ## 💻 Technical Arsenal
 
 ### 🌐 Core Web Technologies (MERN)
@@ -72,6 +104,18 @@ What sets me apart: I hold a **BS in Finance & Economics** from the University o
   <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API" />
   &nbsp;
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+</p>
+
+### 🤖 AI Workflows & DevOps Automation
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=docker,fastapi&theme=dark" alt="Docker and FastAPI" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/AI_Workflows-412991?style=for-the-badge&logo=openai&logoColor=white" alt="AI Workflows" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/LLM_Automation-5A45FF?style=for-the-badge&logo=probot&logoColor=white" alt="LLM Automation" />
 </p>
 
 ### ⚙️ Tools, Cloud & Version Control
