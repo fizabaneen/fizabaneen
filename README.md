@@ -83,7 +83,7 @@ What sets me apart: I hold a **BSCS in Computer Scirnce** from the Virtual Unive
 - Productivity and deep-work workspace for distraction-free task execution
 - Session tracking for intentional focus and progress review
 
-### [Wavenest Studio — Precision Audio Metering & Reference Suite](https://vercel.app)
+### [Wavenest Studio — Precision Audio Metering & Reference Suite](https://wavenest.vercel.app)
 
 ![Wavenest Studio preview](./Assets/Software_showcase_banner_for_Wav…_88d8a570.jpg)
 
