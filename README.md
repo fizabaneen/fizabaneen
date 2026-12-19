@@ -1,15 +1,15 @@
 <p align="center">
-  <img src="Assets/Developer_profile_banner_design_5c73db1d.jpg" alt="Fizza Baneen profile banner" width="100%" />
+  <img src="Assets/Developer_profile_banner_design_5c73db1d.jpg" alt="Fiza Baneen Khan profile banner" width="100%" />
 </p>
 
-<!-- <h1 align="center">Hi 👋, I'm Fizza Baneen</h1>               
-<h3 align="center">MERN Stack Developer · AI Enthusiast · Fintech-Minded Engineer</h3>         
+<!-- <h1 align="center">Hi 👋, I'm Fiza Baneen Khan</h1>               
+<h3 align="center">BS Computer Science Student · MERN Stack Developer · AI Workflows</h3>         
       
 <p align="center">    
-  <a href="https://www.fizabeen.com" target="_blank">
+  <a href="https://www.fizabaneen.com" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-255E63?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://linkedin.com/in/fizabaneen" target="_blank">
+  <a href="https://www.linkedin.com/in/fizabaneen/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://x.com/fizabaneen" target="_blank">
@@ -26,15 +26,15 @@
 
 **MERN Stack Developer** with a sharp eye for clean architecture, performant UIs, and intelligent systems. I design and ship full-stack web applications — from RESTful APIs in Node.js to state-managed React frontends — with a relentless focus on code quality, scalability, and real-world impact.
 
-What sets me apart: I hold a **BSCS in Computer Science** from the Virtual University, giving me a rare edge in building **fintech-grade** applications where domain logic and data-driven decision-making are built directly into the product.
+I am pursuing a BS in Computer Science at Virtual University of Pakistan. My academic goal is a 4.0 CGPA and a fully funded master’s degree abroad. I am interested in full-stack engineering, applied AI and research opportunities.
 
 > 🧠 Actively integrating AI capabilities (OpenAI API) into production workflows · 🌍 Open to Full-Time & Freelance Opportunities
 
 <p align="center">
-  <a href="https://www.fizabeen.com" target="_blank">
+  <a href="https://www.fizabaneen.com" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-255E63?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://linkedin.com/in/fizabaneen" target="_blank">
+  <a href="https://www.linkedin.com/in/fizabaneen/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://x.com/fizabaneen" target="_blank">
@@ -146,16 +146,16 @@ What sets me apart: I hold a **BSCS in Computer Science** from the Virtual Unive
 ### 🚀 GitHub Stats & Streak
 
 <div align="center">
-  <img width="100%" src="https://streak-stats.demolab.com/?user=fizabaneen&amp;hide_border=false&amp;card_width=896&amp;background=070D0A&amp;border=1C3A2D&amp;stroke=1C3A2D&amp;ring=2EB872&amp;fire=76B900&amp;currStreakNum=A7F3D0&amp;sideNums=E2E8F0&amp;currStreakLabel=34D399&amp;sideLabels=E2E8F0&amp;dates=E2E8F0" alt="Fizza Baneen's GitHub Streak" />
+  <img width="100%" src="https://streak-stats.demolab.com/?user=fizabaneen&amp;hide_border=false&amp;card_width=896&amp;background=070D0A&amp;border=1C3A2D&amp;stroke=1C3A2D&amp;ring=2EB872&amp;fire=76B900&amp;currStreakNum=A7F3D0&amp;sideNums=E2E8F0&amp;currStreakLabel=34D399&amp;sideLabels=E2E8F0&amp;dates=E2E8F0" alt="Fiza Baneen Khan's GitHub Streak" />
 </div>
 
 <table width="100%" border="1" bordercolor="#1C3A2D" bgcolor="#070D0A" cellpadding="0" cellspacing="12">
   <tr>
     <td width="50%" height="195" align="center" valign="middle" bgcolor="#070D0A" bordercolor="#1C3A2D">
-      <img width="100%" src="https://github-readme-stats.vercel.app/api?username=fizabaneen&amp;show_icons=true&amp;bg_color=070D0A&amp;border_color=1C3A2D&amp;title_color=34D399&amp;text_color=E2E8F0&amp;icon_color=76B900&amp;ring_color=2EB872&amp;hide_border=true&amp;count_private=true&amp;card_width=430" alt="Fizza Baneen's GitHub stats" />
+      <img width="100%" src="https://github-readme-stats.vercel.app/api?username=fizabaneen&amp;show_icons=true&amp;bg_color=070D0A&amp;border_color=1C3A2D&amp;title_color=34D399&amp;text_color=E2E8F0&amp;icon_color=76B900&amp;ring_color=2EB872&amp;hide_border=true&amp;count_private=true&amp;card_width=430" alt="Fiza Baneen Khan's GitHub stats" />
     </td>
     <td width="50%" height="195" align="center" valign="middle" bgcolor="#070D0A" bordercolor="#1C3A2D">
-      <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fizabaneen&amp;layout=compact&amp;bg_color=070D0A&amp;border_color=1C3A2D&amp;title_color=34D399&amp;text_color=E2E8F0&amp;icon_color=76B900&amp;hide_border=true&amp;card_width=430" alt="Fizza Baneen's most used programming languages" />
+      <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fizabaneen&amp;layout=compact&amp;bg_color=070D0A&amp;border_color=1C3A2D&amp;title_color=34D399&amp;text_color=E2E8F0&amp;icon_color=76B900&amp;hide_border=true&amp;card_width=430" alt="Fiza Baneen Khan's most used programming languages" />
     </td>
   </tr>
 </table>
@@ -171,3 +171,6 @@ What sets me apart: I hold a **BSCS in Computer Science** from the Virtual Unive
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=fizabaneen&color=blueviolet&style=for-the-badge" alt="Profile Views" />
 </div>
+
+
+[Credly credentials](https://www.credly.com/users/fiza-baneen-khan)
