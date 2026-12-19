@@ -26,7 +26,7 @@
 
 **MERN Stack Developer** with a sharp eye for clean architecture, performant UIs, and intelligent systems. I design and ship full-stack web applications — from RESTful APIs in Node.js to state-managed React frontends — with a relentless focus on code quality, scalability, and real-world impact.
 
-I am pursuing a BS in Computer Science at Virtual University of Pakistan. My academic goal is a 4.0 CGPA and a fully funded master’s degree abroad. I am interested in full-stack engineering, applied AI and research opportunities.
+I am pursuing a BS in Computer Science at Virtual University of Pakistan. My academic goal is a fully funded master’s degree abroad. I am interested in full-stack engineering, applied AI and research opportunities.
 
 > 🧠 Actively integrating AI capabilities (OpenAI API) into production workflows · 🌍 Open to Full-Time & Freelance Opportunities
 
