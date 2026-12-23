@@ -175,4 +175,3 @@ I am pursuing a BS in Computer Science at Virtual University of Pakistan. My aca
 
 [Credly credentials](https://www.credly.com/users/fiza-baneen-khan)
 
-<!-- fixed some of the broken linkes -->
