@@ -1,4 +1,4 @@
-<p align="center">
+<p align="center"> 
   <img src="Assets/Developer_profile_banner_design_5c73db1d.jpg" alt="Fiza Baneen Khan profile banner" width="100%" /> 
 </p>
 
