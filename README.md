@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:052E24,50:0F766E,100:34D399&height=170&section=header&text=Fiza%20Baneen%20Khan&fontSize=46&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" width="100%" alt="Fiza Baneen Khan" />
+<img src="https://capsule-render.vercel.app/api? type=waving&color=0:052E24,50:0F766E,100:34D399&height=170&section=header&text=Fiza%20Baneen%20Khan&fontSize=46&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" width="100%" alt="Fiza Baneen Khan" />
 
 ### MERN Stack Developer &amp; AI Enthusiast
 
