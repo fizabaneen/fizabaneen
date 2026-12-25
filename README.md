@@ -113,7 +113,6 @@ I am pursuing a BS in Computer Science at Virtual University of Pakistan. My aca
 
 - **Front-End Developer Intern**, DevelopersHub Corporation *(Remote · May–Jul 2026)* — Built responsive, cross-browser UI components and collaborated via code reviews.
 - **Front-End Development Intern**, CodeAlpha *(Remote · Jun 2026)* — Built a music player, calculator, and image gallery with responsive layouts.
-- **Credentials:** [Credly](https://www.credly.com/users/fiza-baneen-khan)
 
 
 <div align="center">
@@ -155,7 +154,7 @@ I am pursuing a BS in Computer Science at Virtual University of Pakistan. My aca
   </tr>
 </table>
 
-[Credly badge wallet →](https://www.credly.com/users/fiza-baneen-khan)
+
 
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:34A853,35:FBBC05,70:EA4335,100:4285F4&height=3&width=100%" width="100%" height="3" alt="" />
