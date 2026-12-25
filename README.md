@@ -52,26 +52,6 @@ I am pursuing a BS in Computer Science at Virtual University of Pakistan. My aca
 
 --- -->
 
-## 💼 Professional Experience
-
-### 🏢 Front-End Developer Intern — DevelopersHub Corporation *(Remote · May–Jul 2026)*
-
-- Completed a 6-week internship building responsive, cross-browser interfaces from design specs.
-- Refined UI components and collaborated with a distributed team through code reviews.
-
-### 🏢 Front-End Development Intern — CodeAlpha *(Remote · Jun 2026)*
-
-- Built three front-end apps: a music player, calculator, and image gallery.
-- Added custom UI assets, interactive components, and responsive layouts.
-
----
-
-## 🎓 Education
-
-- **BS in Computer Science** — *Virtual University of Pakistan (In Progress)*
-
----
-
 ## Selected Projects
 
 <table width="100%" border="1" bordercolor="#1C3A2D" bgcolor="#070D0A" cellpadding="10" cellspacing="8">
@@ -125,7 +105,19 @@ I am pursuing a BS in Computer Science at Virtual University of Pakistan. My aca
   </tr>
 </table>
 
----
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:34A853,35:FBBC05,70:EA4335,100:4285F4&height=3&width=100%" width="100%" height="3" alt="" />
+</div>
+
+## Experience & Credentials
+
+- **Front-End Developer Intern**, DevelopersHub Corporation *(Remote · May–Jul 2026)* — Built responsive, cross-browser UI components and collaborated via code reviews.
+- **Front-End Development Intern**, CodeAlpha *(Remote · Jun 2026)* — Built a music player, calculator, and image gallery with responsive layouts.
+- **Credentials:** [Credly](https://www.credly.com/users/fiza-baneen-khan)
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:34A853,35:FBBC05,70:EA4335,100:4285F4&height=3&width=100%" width="100%" height="3" alt="" />
+</div>
 
 ## 💻 Technical Arsenal
 
@@ -159,7 +151,9 @@ I am pursuing a BS in Computer Science at Virtual University of Pakistan. My aca
   <img src="https://img.shields.io/badge/CapCut-000000?style=for-the-badge&logo=capcut&logoColor=white" alt="CapCut" />
 </div>
 
----
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:34A853,35:FBBC05,70:EA4335,100:4285F4&height=3&width=100%" width="100%" height="3" alt="" />
+</div>
 
 ### 🚀 GitHub Stats & Streak
 
@@ -178,6 +172,10 @@ I am pursuing a BS in Computer Science at Virtual University of Pakistan. My aca
   </tr>
 </table>
 
+<div align="center">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=fizabaneen&amp;theme=github-compact&amp;area=true&amp;hide_border=true&amp;grid=false&amp;from=2026-01-01&amp;to=2026-12-26" alt="Contribution Activity Graph" width="100%" />
+</div>
+
 ### 🏆 GitHub Trophies
 
 <div align="center">
@@ -190,6 +188,26 @@ I am pursuing a BS in Computer Science at Virtual University of Pakistan. My aca
   <img src="https://komarev.com/ghpvc/?username=fizabaneen&color=blueviolet&style=for-the-badge" alt="Profile Views" />
 </div>
 
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:34A853,35:FBBC05,70:EA4335,100:4285F4&height=3&width=100%" width="100%" height="3" alt="" />
+</div>
 
-[Credly credentials](https://www.credly.com/users/fiza-baneen-khan)
+## Connect
+
+Open to full-stack engineering, applied AI, and freelance opportunities.
+
+<p>
+  <a href="https://www.fizabaneen.com"><img src="https://img.shields.io/badge/Portfolio-255E63?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio" /></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/fizabaneen/"><img src="https://img.shields.io/badge/LinkedIn-1C3A2D?style=for-the-badge&logo=linkedin&logoColor=34D399" alt="LinkedIn" /></a>&nbsp;&nbsp;
+  <a href="https://x.com/fizabaneen"><img src="https://img.shields.io/badge/X-1C3A2D?style=for-the-badge&logo=x&logoColor=34D399" alt="X" /></a>&nbsp;&nbsp;
+  <a href="mailto:thefizzab@gmail.com"><img src="https://img.shields.io/badge/Email-1C3A2D?style=for-the-badge&logo=gmail&logoColor=34D399" alt="Email" /></a>
+</p>
+
+<div align="center">
+
+Building full-stack web applications and applied AI workflows.
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:052E24,50:0F766E,100:34D399&height=110&section=footer" width="100%" alt="" />
 
