@@ -1,24 +1,24 @@
-<p align="center"> 
-  <img src="Assets/Developer_profile_banner_design_5c73db1d.jpg" alt="Fiza Baneen Khan profile banner" width="100%" /> 
-</p>
+<div align="center">
 
-<!-- <h1 align="center">Hi 👋, I'm Fiza Baneen Khan</h1>               
-<h3 align="center">BS Computer Science Student · MERN Stack Developer · AI Workflows</h3>         
-      
-<p align="center">    
-  <a href="https://www.fizabaneen.com" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-255E63?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/fizabaneen/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://x.com/fizabaneen" target="_blank">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
-  </a>
-  <a href="mailto:thefizzab@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p> -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:052E24,50:0F766E,100:34D399&height=170&section=header&text=Fiza%20Baneen%20Khan&fontSize=46&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" width="100%" alt="Fiza Baneen Khan" />
+
+### MERN Stack Developer &amp; AI Enthusiast
+
+I build full-stack web applications with React, Node.js, and modern JavaScript.<br />
+I am pursuing a BS in Computer Science at Virtual University of Pakistan, with an interest in applied AI and research.
+
+<br />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=34D399&center=true&vCenter=true&width=680&lines=MERN+Stack+Developer;AI+Workflow+Builder;Full-Stack+Web+Applications;Computer+Science+Student" alt="MERN Stack Developer, AI Workflow Builder, Full-Stack Web Applications, Computer Science Student" />
+
+<br />
+
+<a href="https://www.fizabaneen.com"><img src="https://img.shields.io/badge/Portfolio-255E63?style=flat-square&logo=About.me&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/fizabaneen/"><img src="https://img.shields.io/badge/LinkedIn-1C3A2D?style=flat-square&logo=linkedin&logoColor=34D399" alt="LinkedIn" /></a>
+<a href="https://x.com/fizabaneen"><img src="https://img.shields.io/badge/X-1C3A2D?style=flat-square&logo=x&logoColor=34D399" alt="X" /></a>
+<a href="mailto:thefizzab@gmail.com"><img src="https://img.shields.io/badge/Email-1C3A2D?style=flat-square&logo=gmail&logoColor=34D399" alt="Email" /></a>
+
+</div>
 
 ---
 
