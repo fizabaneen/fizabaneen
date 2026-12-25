@@ -20,9 +20,14 @@ I am pursuing a BS in Computer Science at Virtual University of Pakistan, with a
 
 </div>
 
----
 
-## 💫 About Me
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:34A853,35:FBBC05,70:EA4335,100:4285F4&height=3&width=100%" width="100%" height="3" alt="" />
+</div>
+
+
+
+<!-- ## 💫 About Me
 
 **MERN Stack Developer** with a sharp eye for clean architecture, performant UIs, and intelligent systems. I design and ship full-stack web applications — from RESTful APIs in Node.js to state-managed React frontends — with a relentless focus on code quality, scalability, and real-world impact.
 
@@ -45,7 +50,7 @@ I am pursuing a BS in Computer Science at Virtual University of Pakistan. My aca
   </a>
 </p>
 
----
+--- -->
 
 ## 💼 Professional Experience
 
@@ -67,45 +72,58 @@ I am pursuing a BS in Computer Science at Virtual University of Pakistan. My aca
 
 ---
 
-## 🚀 Featured Projects
+## Selected Projects
 
-### [Sahulat — Everyday Home Services Platform](https://sahulat-home-services-ui.vercel.app/)
-
-![Sahulat preview](./Assets/baner%202.jpg)
-
-- Full-stack home services UI with service booking workflows
-- Responsive dashboard and modern component architecture
-
-### [FocusFlow — Intentional Focus Workspace](https://focus-flow-two-psi.vercel.app/)
-
-![FocusFlow preview](./Assets/baner%201.jpg)
-
-- Productivity and deep-work workspace for distraction-free task execution
-- Session tracking for intentional focus and progress review
-
-### [Wavenest Studio — Precision Audio Metering & Reference Suite](https://wavenest.vercel.app)
-
-![Wavenest Studio preview](./Assets/Software_showcase_banner_for_Wav…_88d8a570.jpg)
-
-- Browser-based audio analysis suite with 20Hz–20kHz real-time FFT spectrum
-- BS.1770 LUFS loudness metering and stereo goniometer/phase correlation
-- BPM and key detection with YouTube/lossless audio reference workflows
-
-### [VELORA — Luxury Fragrance E-Commerce Store](https://fizabaneen.github.io/e-commerce-perfume/)
-
-![VELORA preview](./Assets/Luxury_fragrance_website_product…_35d4fad9.jpg)
-
-- Responsive luxury fragrance storefront with product categories and quick-view details
-- Interactive shopping cart with quantity controls and saved cart state
-- [GitHub repository](https://github.com/fizabaneen/e-commerce-perfume)
-
-### [FB Cosmetic — Responsive Beauty Storefront](https://fizabaneen.github.io/Website-Design-Using-Tailwind-CSS/)
-
-![FB Cosmetic preview](./Assets/Software_product_showcase_banner…_ec75feae.jpg)
-
-- Responsive cosmetics storefront with 13 products across makeup, skincare, fragrance, and gift sets
-- CSS-powered product filters and mobile navigation, built with HTML, CSS, and Tailwind CSS
-- [GitHub repository](https://github.com/fizabaneen/Website-Design-Using-Tailwind-CSS)
+<table width="100%" border="1" bordercolor="#1C3A2D" bgcolor="#070D0A" cellpadding="10" cellspacing="8">
+  <tr>
+    <td width="50%" valign="top">
+      <table width="100%" border="0" cellpadding="8" cellspacing="0"><tr><td align="center" bgcolor="#1C3A2D"><strong><font color="#FFFFFF">Sahulat</font></strong></td></tr></table>
+      <br />
+      <b>Focus:</b> A home services platform with service booking workflows.<br />
+      <b>Highlights:</b> Responsive dashboard and modern component architecture.
+      <br /><br />
+      <a href="https://sahulat-home-services-ui.vercel.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-255E63?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Sahulat live demo" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <table width="100%" border="0" cellpadding="8" cellspacing="0"><tr><td align="center" bgcolor="#1C3A2D"><strong><font color="#FFFFFF">FocusFlow</font></strong></td></tr></table>
+      <br />
+      <b>Focus:</b> A productivity and deep-work workspace for distraction-free work.<br />
+      <b>Highlights:</b> Focus session tracking and progress review.
+      <br /><br />
+      <a href="https://focus-flow-two-psi.vercel.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-255E63?style=for-the-badge&logo=googlechrome&logoColor=white" alt="FocusFlow live demo" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <table width="100%" border="0" cellpadding="8" cellspacing="0"><tr><td align="center" bgcolor="#1C3A2D"><strong><font color="#FFFFFF">Wavenest Studio</font></strong></td></tr></table>
+      <br />
+      <b>Focus:</b> Browser-based audio metering and reference tools.<br />
+      <b>Highlights:</b> Real-time spectrum analysis, LUFS loudness, stereo phase, BPM and key detection.
+      <br /><br />
+      <a href="https://wavenest.vercel.app"><img src="https://img.shields.io/badge/LIVE_DEMO-255E63?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Wavenest Studio live demo" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <table width="100%" border="0" cellpadding="8" cellspacing="0"><tr><td align="center" bgcolor="#1C3A2D"><strong><font color="#FFFFFF">VELORA</font></strong></td></tr></table>
+      <br />
+      <b>Focus:</b> A luxury fragrance storefront with product categories and quick views.<br />
+      <b>Highlights:</b> Responsive shopping cart with quantity controls and saved cart state.
+      <br /><br />
+      <a href="https://fizabaneen.github.io/e-commerce-perfume/"><img src="https://img.shields.io/badge/LIVE_DEMO-255E63?style=for-the-badge&logo=googlechrome&logoColor=white" alt="VELORA live demo" /></a>
+      <a href="https://github.com/fizabaneen/e-commerce-perfume"><img src="https://img.shields.io/badge/REPO-1C3A2D?style=for-the-badge&logo=github&logoColor=34D399" alt="VELORA repository" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <table width="100%" border="0" cellpadding="8" cellspacing="0"><tr><td align="center" bgcolor="#1C3A2D"><strong><font color="#FFFFFF">FB Cosmetic</font></strong></td></tr></table>
+      <br />
+      <b>Focus:</b> A responsive cosmetics storefront with 13 products across beauty categories.<br />
+      <b>Highlights:</b> Product filters and mobile navigation.
+      <br /><br />
+      <a href="https://fizabaneen.github.io/Website-Design-Using-Tailwind-CSS/"><img src="https://img.shields.io/badge/LIVE_DEMO-255E63?style=for-the-badge&logo=googlechrome&logoColor=white" alt="FB Cosmetic live demo" /></a>
+      <a href="https://github.com/fizabaneen/Website-Design-Using-Tailwind-CSS"><img src="https://img.shields.io/badge/REPO-1C3A2D?style=for-the-badge&logo=github&logoColor=34D399" alt="FB Cosmetic repository" /></a>
+    </td>
+  </tr>
+</table>
 
 ---
 
