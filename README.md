@@ -115,6 +115,48 @@ I am pursuing a BS in Computer Science at Virtual University of Pakistan. My aca
 - **Front-End Development Intern**, CodeAlpha *(Remote · Jun 2026)* — Built a music player, calculator, and image gallery with responsive layouts.
 - **Credentials:** [Credly](https://www.credly.com/users/fiza-baneen-khan)
 
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:34A853,35:FBBC05,70:EA4335,100:4285F4&height=3&width=100%" width="100%" height="3" alt="" />
+</div>
+
+## Verified digital badges
+
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <a href="https://www.credly.com/badges/71f652d8-3973-4baf-8ae4-5981bc2776db/public_url">
+        <img src="https://images.credly.com/images/86687ad2-84e0-4d7c-876e-ea6c9fe25d82/linkedin_thumb_blob" width="130" alt="GitHub Copilot - Proficient" />
+      </a>
+      <br />
+      <strong>GitHub Copilot - Proficient (Microsoft)</strong>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.credly.com/badges/46179409-a948-4642-989d-1839e5b14f66/public_url">
+        <img src="https://images.credly.com/images/e5d0c55b-6904-4764-973a-25bd210ccd1a/linkedin_thumb_blob" width="130" alt="Google Prompting Essentials" />
+      </a>
+      <br />
+      <strong>Google Prompting Essentials</strong>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.credly.com/badges/d327376b-f0a7-48c8-bec3-5dca3ec6a3f6/public_url">
+        <img src="https://images.credly.com/images/ea3eec65-ddad-4242-9c59-1defac0fa2d9/linkedin_thumb_image.png" width="130" alt="Google AI Essentials" />
+      </a>
+      <br />
+      <strong>Google AI Essentials</strong>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.credly.com/badges/a971738a-8181-4fdd-81df-1d1d66d08685/public_url">
+        <img src="https://images.credly.com/images/782f33e7-c4b5-4d1d-a7ce-02f25b7b9a1e/linkedin_thumb_blob" width="130" alt="Google AI Professional Certificate" />
+      </a>
+      <br />
+      <strong>Google AI Professional Certificate</strong>
+    </td>
+  </tr>
+</table>
+
+[Credly badge wallet →](https://www.credly.com/users/fiza-baneen-khan)
+
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:34A853,35:FBBC05,70:EA4335,100:4285F4&height=3&width=100%" width="100%" height="3" alt="" />
 </div>
