@@ -12,7 +12,7 @@ I am pursuing a BS in Computer Science at Virtual University of Pakistan, with a
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=34D399&center=true&vCenter=true&width=680&lines=MERN+Stack+Developer;AI+Workflow+Builder;Full-Stack+Web+Applications;Computer+Science+Student" alt="MERN Stack Developer, AI Workflow Builder, Full-Stack Web Applications, Computer Science Student" />
 
 <br />
-
+ 
 <a href="https://www.fizabaneen.com"><img src="https://img.shields.io/badge/Portfolio-255E63?style=flat-square&logo=About.me&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/fizabaneen/"><img src="https://img.shields.io/badge/LinkedIn-1C3A2D?style=flat-square&logo=linkedin&logoColor=34D399" alt="LinkedIn" /></a>
 <a href="https://x.com/fizabaneen"><img src="https://img.shields.io/badge/X-1C3A2D?style=flat-square&logo=x&logoColor=34D399" alt="X" /></a>
