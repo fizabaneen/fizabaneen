@@ -205,10 +205,10 @@ I am pursuing a BS in Computer Science at Virtual University of Pakistan. My aca
 <table width="100%" border="1" bordercolor="#1C3A2D" bgcolor="#070D0A" cellpadding="0" cellspacing="12">
   <tr>
     <td width="50%" height="195" align="center" valign="middle" bgcolor="#070D0A" bordercolor="#1C3A2D">
-      <img width="100%" src="https://github-readme-stats.vercel.app/api?username=fizabaneen&amp;show_icons=true&amp;bg_color=070D0A&amp;border_color=1C3A2D&amp;title_color=34D399&amp;text_color=E2E8F0&amp;icon_color=76B900&amp;ring_color=2EB872&amp;hide_border=true&amp;count_private=true&amp;card_width=430" alt="Fiza Baneen Khan's GitHub stats" />
+      <img width="100%" src="https://gitshine.com/api?username=fizabaneen&amp;show_icons=true&amp;bg_color=070D0A&amp;border_color=1C3A2D&amp;title_color=34D399&amp;text_color=E2E8F0&amp;icon_color=76B900&amp;ring_color=2EB872&amp;hide_border=true&amp;card_width=430" alt="Fiza Baneen Khan's GitHub stats" />
     </td>
     <td width="50%" height="195" align="center" valign="middle" bgcolor="#070D0A" bordercolor="#1C3A2D">
-      <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fizabaneen&amp;layout=compact&amp;bg_color=070D0A&amp;border_color=1C3A2D&amp;title_color=34D399&amp;text_color=E2E8F0&amp;icon_color=76B900&amp;hide_border=true&amp;card_width=430" alt="Fiza Baneen Khan's most used programming languages" />
+      <img width="100%" src="https://gitshine.com/api/top-langs?username=fizabaneen&amp;layout=compact&amp;bg_color=070D0A&amp;border_color=1C3A2D&amp;title_color=34D399&amp;text_color=E2E8F0&amp;icon_color=76B900&amp;hide_border=true&amp;card_width=430" alt="Fiza Baneen Khan's most used programming languages" />
     </td>
   </tr>
 </table>
